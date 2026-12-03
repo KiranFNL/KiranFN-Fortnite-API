@@ -1,4 +1,4 @@
-# KiranFN API
+# KiranFN Fortnite API
 
 Die **KiranFN API** ist eine zentrale Fortnite-API, die verschiedene Spieldaten über eine einheitliche Schnittstelle bereitstellt. Sie bietet Zugriff auf AES-Schlüssel und PAK-Informationen sowie Fortnite-Cosmetics, Emergency-Mitteilungen und aktuelle News.
 
