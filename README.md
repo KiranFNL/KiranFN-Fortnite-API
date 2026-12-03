@@ -2,14 +2,10 @@
 
 Die **KiranFN API** ist eine zentrale Fortnite-API, die verschiedene Spieldaten über eine einheitliche Schnittstelle bereitstellt. Sie bietet Zugriff auf AES-Schlüssel und PAK-Informationen sowie Fortnite-Cosmetics, Emergency-Mitteilungen und aktuelle News.
 
-Alle Daten sind über separate Endpunkte abrufbar. Dadurch können Entwickler die gewünschten Informationen einfach in eigene Anwendungen, Discord-Bots oder andere Projekte integrieren.
-
-Die API ist auf Railway gehostet und verwendet eine gemeinsame Basis-URL für alle verfügbaren Endpunkte.
-
-**API-Basis-URL**
+## API-Basis-URL
 
 ```text
-https://kiranfn-api.up.railway.app/api/v1
+https://kiranfn-api.pages.dev/api/v1
 ```
 
 ## Endpunkte
@@ -34,7 +30,7 @@ Die dynamischen Schlüssel enthalten:
 GET /cosmetics
 ```
 
-Stellt Fortnite-Cosmetics-Daten bereit. Damit können Anwendungen Informationen zu verschiedenen kosmetischen Gegenständen abrufen.
+Stellt Fortnite-Cosmetics-Daten bereit.
 
 ### 3. Emergency
 
@@ -42,7 +38,7 @@ Stellt Fortnite-Cosmetics-Daten bereit. Damit können Anwendungen Informationen 
 GET /emergency
 ```
 
-Stellt Fortnite-Emergency-Daten bereit, beispielsweise Informationen zu wichtigen Mitteilungen und Spielereignissen.
+Stellt Fortnite-Emergency-Daten bereit.
 
 ### 4. News
 
@@ -50,28 +46,26 @@ Stellt Fortnite-Emergency-Daten bereit, beispielsweise Informationen zu wichtige
 GET /news
 ```
 
-Stellt Fortnite-News-Daten bereit, damit Anwendungen aktuelle Informationen und Neuigkeiten aus Fortnite abrufen können.
-
----
+Stellt aktuelle Fortnite-News bereit.
 
 ## Übersicht
 
-| Endpunkt     | Funktion               |
-| ------------ | ---------------------- |
-| `/aes`       | AES- und PAK-Daten     |
-| `/cosmetics` | Fortnite-Cosmetics     |
+| Endpunkt | Funktion |
+|---|---|
+| `/aes` | AES- und PAK-Daten |
+| `/cosmetics` | Fortnite-Cosmetics |
 | `/emergency` | Emergency-Mitteilungen |
-| `/news`      | Fortnite-News          |
+| `/news` | Fortnite-News |
 
 ## Verwendung
 
 Alle Endpunkte verwenden dieselbe API-Basis-URL:
 
 ```text
-https://kiranfn-api.up.railway.app/api/v1
+https://kiranfn-api.pages.dev/api/v1
 ```
 
 Die gewünschten Daten können durch einen HTTP-GET-Aufruf des jeweiligen Endpunkts abgerufen werden.
 
-**Projekt:** KiranFN API
+**Projekt:** KiranFN API  
 **Kategorie:** Fortnite API
