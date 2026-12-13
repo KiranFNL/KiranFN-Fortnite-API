@@ -1,6 +1,6 @@
 # KiranFN Fortnite API
 
-Die **KiranFN API** ist eine zentrale Fortnite-API, die verschiedene Spieldaten über eine einheitliche Schnittstelle bereitstellt. Sie bietet Zugriff auf AES-Schlüssel und PAK-Informationen sowie Fortnite-Cosmetics, Emergency-Mitteilungen und aktuelle News.
+Die **KiranFN API** ist eine zentrale Fortnite-API, die verschiedene Spieldaten über eine einheitliche Schnittstelle bereitstellt. Sie bietet Zugriff auf AES-Schlüssel und PAK-Informationen sowie Fortnite-Cosmetics, Emergency-Mitteilungen, aktuelle News und CDN-Bild-URLs.
 
 ## API-Basis-URL
 
@@ -48,14 +48,23 @@ GET /news
 
 Stellt aktuelle Fortnite-News bereit.
 
+### 5. CDN Image URLs
+
+```http
+GET /url
+```
+
+Liefert eine zusammengeführte Liste der gefundenen Fortnite-CDN-Bild-URLs.
+
 ## Übersicht
 
-| Endpunkt | Funktion |
-|---|---|
-| `/aes` | AES- und PAK-Daten |
-| `/cosmetics` | Fortnite-Cosmetics |
+| Endpunkt     | Funktion               |
+| ------------ | ---------------------- |
+| `/aes`       | AES- und PAK-Daten     |
+| `/cosmetics` | Fortnite-Cosmetics     |
 | `/emergency` | Emergency-Mitteilungen |
-| `/news` | Fortnite-News |
+| `/news`      | Fortnite-News          |
+| `/url`       | Fortnite-CDN-Bild-URLs |
 
 ## Verwendung
 
@@ -67,5 +76,5 @@ https://kiranfn-api.pages.dev/api/v1
 
 Die gewünschten Daten können durch einen HTTP-GET-Aufruf des jeweiligen Endpunkts abgerufen werden.
 
-**Projekt:** KiranFN API  
+**Projekt:** KiranFN API
 **Kategorie:** Fortnite API
